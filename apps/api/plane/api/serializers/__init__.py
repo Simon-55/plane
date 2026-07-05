@@ -48,6 +48,11 @@ from .module import (
     ModuleCreateSerializer,
     ModuleUpdateSerializer,
 )
+from .page import (
+    PageSerializer,
+    PageCreateSerializer,
+    PageUpdateSerializer,
+)
 from .intake import (
     IntakeIssueSerializer,
     IntakeIssueCreateSerializer,
